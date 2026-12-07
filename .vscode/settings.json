@@ -2,5 +2,12 @@
     "java.project.sourcePaths": ["src"],
     "java.project.outputPath": "out",
     "files.encoding": "utf8",
-    "terminal.integrated.defaultProfile.windows": "Command Prompt"
+    "terminal.integrated.defaultProfile.windows": "Command Prompt",
+    "terminal.integrated.profiles.windows": {
+        "Command Prompt": {
+            "path": "cmd.exe",
+            "args": ["/K", "chcp 65001"]
+        }
+    },
+    "java.debug.settings.vmArgs": "-Dfile.encoding=UTF-8"
 }

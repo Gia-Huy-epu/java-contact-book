@@ -22,7 +22,9 @@ public class Main {
         }
 
         ensureDirectories();
-        Scanner scanner = new Scanner(System.in, StandardCharsets.UTF_8);
+        Scanner scanner = (System.console() != null)
+                ? new Scanner(System.console().reader())
+                : new Scanner(System.in, StandardCharsets.UTF_8);
         configManager = new ConfigManager();
         ui = new ConsoleUI(scanner, configManager.getLanguage());
 
