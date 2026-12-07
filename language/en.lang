@@ -1,0 +1,124 @@
+# English Language Pack (EN) - Console Contact Book System
+app.banner=CONSOLE CONTACT BOOK MANAGEMENT SYSTEM
+app.subtitle=Group 22 - Class D19CNPM5 - Electric Power University
+app.goodbye=Thank you for using Contact Book. Goodbye!
+app.press_enter=Press Enter to continue...
+app.invalid_choice=Invalid choice. Please try again!
+app.invalid_number=Please enter a valid integer!
+app.cancelled=Operation cancelled.
+
+auth.title=ACCOUNT AUTHENTICATION
+auth.login=1. Login
+auth.register=2. Register new account
+auth.change_lang=3. Switch display language (VI / EN)
+auth.exit=0. Exit application
+auth.choose=Select an option: 
+auth.username=Username: 
+auth.display_name=Display name: 
+auth.password=Password: 
+auth.confirm_password=Confirm password: 
+auth.register_success=Account registered successfully! You can log in now.
+auth.login_success=Login successful! Welcome back, %s.
+auth.err_empty=Input cannot be empty!
+auth.err_username_format=Username must be 3-20 alphanumeric/underscore characters!
+auth.err_username_exists=Username already exists! Please choose another one.
+auth.err_password_short=Password must be at least 4 characters long!
+auth.err_password_mismatch=Confirmation password does not match! Please try again.
+auth.err_login_failed=Invalid username or password!
+auth.logout_success=Data saved securely and logged out.
+
+menu.title=MAIN MENU - CONTACT BOOK
+menu.user_info=User: %s (@%s) | Total contacts: %d | Sort: %s
+menu.1=1. View all contacts
+menu.2=2. Add new contact
+menu.3=3. Search & Filter contacts
+menu.4=4. Edit contact information
+menu.5=5. Delete contact
+menu.6=6. Favorites & Group statistics
+menu.7=7. Import / Export contacts (.CSV)
+menu.8=8. Settings (Language & Default sort)
+menu.9=9. Logout
+menu.0=0. Exit application
+menu.choose=Enter your choice (0-9): 
+
+table.id=ID
+table.name=Full Name
+table.phone=Phone Number
+table.email=Email
+table.group=Group
+table.fav=Fav
+table.address=Address
+table.note=Note
+table.created=Created At
+table.empty=Contact list is empty or no matching records found.
+table.total=Total displayed records: %d
+
+contact.add_title=ADD NEW CONTACT
+contact.edit_title=EDIT CONTACT INFORMATION
+contact.delete_title=DELETE CONTACT
+contact.enter_name=Full name (*): 
+contact.enter_phone=Phone number (10 digits starting with 0 or +84) (*): 
+contact.enter_email=Email (Press Enter to skip): 
+contact.enter_address=Address (Press Enter to skip): 
+contact.choose_group=Choose group [1. Gia dinh | 2. Ban be | 3. Cong viec | 4. Khac] (default 4): 
+contact.enter_fav=Mark as Favorite? (Y/N, default N): 
+contact.enter_note=Note (Press Enter to skip): 
+contact.keep_hint=(Press Enter to keep current value)
+contact.enter_id=Enter Contact ID: 
+contact.not_found=Contact with ID = %d not found.
+contact.err_name_empty=Full name cannot be empty!
+contact.err_phone_invalid=Invalid phone number! Must start with 0 or +84 followed by 9 digits (e.g., 0912345678).
+contact.err_phone_duplicate=This phone number already exists in your contact book!
+contact.err_email_invalid=Invalid email format (e.g., name@gmail.com)!
+contact.add_success=Contact added (ID: %d) and encrypted to disk successfully!
+contact.edit_success=Contact (ID: %d) updated successfully!
+contact.delete_confirm=Are you sure you want to delete '%s' (Phone: %s)? (Y/N): 
+contact.delete_success=Contact (ID: %d) deleted and saved!
+
+group.family=Gia dinh
+group.friends=Ban be
+group.work=Cong viec
+group.other=Khac
+
+search.title=SEARCH, FILTER & SORT CONTACTS
+search.opt1=1. Accent-insensitive search (by Name / Phone / Email / Group)
+search.opt2=2. Filter by Group
+search.opt3=3. Filter Favorites (*)
+search.opt4=4. Sort current contacts (A-Z / Z-A / Newest)
+search.opt0=0. Back to Main Menu
+search.enter_keyword=Enter search keyword: 
+search.sort_prompt=Choose sort order [1. Name A-Z | 2. Name Z-A | 3. Newest]: 
+search.sorted_msg=Contacts sorted by: %s
+
+stats.title=FAVORITES & GROUP STATISTICS
+stats.fav_section=--- FAVORITE CONTACTS (*) ---
+stats.group_section=--- STATISTICS BY GROUP ---
+stats.col_group=Contact Group
+stats.col_count=Count
+stats.col_percent=Share
+stats.total_contacts=Total contacts: %d (Favorites: %d)
+
+csv.title=IMPORT / EXPORT CSV
+csv.opt1=1. Export all contacts to .CSV (exports/)
+csv.opt2=2. Import contacts from .CSV file
+csv.opt0=0. Back to Main Menu
+csv.export_success=Exported successfully to: %s (Total: %d contacts, UTF-8 BOM).
+csv.export_empty=Contact book is empty, nothing to export!
+csv.import_prompt=Enter .csv file path (Press Enter for default '%s'): 
+csv.import_not_found=CSV file not found at: %s
+csv.import_result=CSV Import finished -> Imported: %d | Skipped duplicates: %d | Invalid rows: %d
+csv.error=CSV file error: %s
+
+settings.title=SYSTEM SETTINGS (.CFG)
+settings.current=Current config -> Language: %s | Default sort: %s | Page size: %d
+settings.opt1=1. Change language (VI / EN)
+settings.opt2=2. Change default sort (NAME_ASC / NAME_DESC / CREATED_DESC)
+settings.opt3=3. Change rows per page (page_size)
+settings.opt0=0. Back to Main Menu
+settings.lang_prompt=Select language [1. Tieng Viet (VI) | 2. English (EN)]: 
+settings.sort_prompt=Select default sort [1. Name A-Z | 2. Name Z-A | 3. Newest]: 
+settings.page_prompt=Enter rows per page (5 - 50): 
+settings.saved=New configuration saved to config/settings.cfg!
+
+list.title=ALL CONTACTS
+list.page_info=Page %d / %d (Total %d contacts) | [N] Next | [P] Prev | [A] View All | [0] Back: 

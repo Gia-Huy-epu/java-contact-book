@@ -1,0 +1,124 @@
+# Bo tu dien Tieng Viet (VI) - He thong So danh ba Console
+app.banner=HE THONG QUAN LY SO DANH BA CONSOLE
+app.subtitle=Nhom 22 - Lop D19CNPM5 - Truong Dai hoc Dien luc
+app.goodbye=Cam on ban da su dung ung dung So danh ba. Hen gap lai!
+app.press_enter=Nhan Enter de tiep tuc...
+app.invalid_choice=Lua chon khong hop le. Vui long nhap lai!
+app.invalid_number=Vui long nhap mot so nguyen hop le!
+app.cancelled=Da huy thao tac.
+
+auth.title=XAC THUC TAI KHOAN
+auth.login=1. Dang nhap (Login)
+auth.register=2. Dang ky tai khoan moi (Register)
+auth.change_lang=3. Doi ngon ngu hien thi (VI / EN)
+auth.exit=0. Thoat chuong trinh
+auth.choose=Chon chuc nang: 
+auth.username=Ten dang nhap (username): 
+auth.display_name=Ten hien thi: 
+auth.password=Mat khau: 
+auth.confirm_password=Xac nhan mat khau: 
+auth.register_success=Dang ky tai khoan thanh cong! Ban co the dang nhap ngay bay gio.
+auth.login_success=Dang nhap thanh cong! Xin chao, %s.
+auth.err_empty=Thong tin khong duoc de trong!
+auth.err_username_format=Username chi gom chu cai, so, dau gach duoi (3-20 ky tu)!
+auth.err_username_exists=Ten dang nhap da ton tai! Vui long chon ten khac.
+auth.err_password_short=Mat khau phai co it nhat 4 ky tu!
+auth.err_password_mismatch=Mat khau xac nhan khong khop! Vui long thu lai.
+auth.err_login_failed=Sai ten dang nhap hoac mat khau!
+auth.logout_success=Da luu du lieu an toan va dang xuat tai khoan.
+
+menu.title=MENU CHINH - SO DANH BA
+menu.user_info=Nguoi dung: %s (@%s) | Tong lien he: %d | Sap xep: %s
+menu.1=1. Xem toan bo danh ba
+menu.2=2. Them lien he moi
+menu.3=3. Tim kiem & Loc lien he
+menu.4=4. Chinh sua thong tin lien he
+menu.5=5. Xoa lien he
+menu.6=6. Danh sach Yeu thich & Thong ke nhom
+menu.7=7. Nhap / Xuat danh ba (.CSV)
+menu.8=8. Cai dat (Ngon ngu & Sap xep mac dinh)
+menu.9=9. Dang xuat tai khoan
+menu.0=0. Thoat chuong trinh
+menu.choose=Nhap lua chon cua ban (0-9): 
+
+table.id=ID
+table.name=Ho va ten
+table.phone=So dien thoai
+table.email=Email
+table.group=Nhom
+table.fav=YT
+table.address=Dia chi
+table.note=Ghi chu
+table.created=Ngay tao
+table.empty=Danh ba hien dang trong hoac khong co ket qua phu hop.
+table.total=Tong so ban ghi hien thi: %d
+
+contact.add_title=THEM LIEN HE MOI
+contact.edit_title=CHINH SUA THONG TIN LIEN HE
+contact.delete_title=XOA LIEN HE
+contact.enter_name=Ho va ten (*): 
+contact.enter_phone=So dien thoai (10 so, bat dau 0 hoac +84) (*): 
+contact.enter_email=Email (Enter de bo qua): 
+contact.enter_address=Dia chi (Enter de bo qua): 
+contact.choose_group=Chon nhom [1. Gia dinh | 2. Ban be | 3. Cong viec | 4. Khac] (mac dinh 4): 
+contact.enter_fav=Danh dau Yeu thich? (Y/N, mac dinh N): 
+contact.enter_note=Ghi chu (Enter de bo qua): 
+contact.keep_hint=(Nhan Enter de giu nguyen gia tri hien tai)
+contact.enter_id=Nhap ID lien he: 
+contact.not_found=Khong tim thay lien he co ID = %d.
+contact.err_name_empty=Ho va ten khong duoc de trong!
+contact.err_phone_invalid=So dien thoai khong hop le! Phai bat dau bang 0 hoac +84 va du 10 chu so (VD: 0912345678).
+contact.err_phone_duplicate=So dien thoai nay da ton tai trong danh ba!
+contact.err_email_invalid=Dia chi Email khong dung dinh dang (VD: ten@gmail.com)!
+contact.add_success=Da them lien he moi (ID: %d) va ma hoa luu thanh cong!
+contact.edit_success=Da cap nhat thong tin lien he (ID: %d) thanh cong!
+contact.delete_confirm=Ban co chac chan muon xoa lien he '%s' (SDT: %s)? (Y/N): 
+contact.delete_success=Da xoa lien he (ID: %d) va cap nhat tep luu!
+
+group.family=Gia dinh
+group.friends=Ban be
+group.work=Cong viec
+group.other=Khac
+
+search.title=TIM KIEM, LOC & SAP XEP DANH BA
+search.opt1=1. Tim kiem gan dung (khong dau tieng Viet theo Ten / SDT / Email / Nhom)
+search.opt2=2. Loc theo Nhom
+search.opt3=3. Loc danh sach Yeu thich (*)
+search.opt4=4. Sap xep danh ba hien tai (A-Z / Z-A / Moi nhat)
+search.opt0=0. Quay lai Menu chinh
+search.enter_keyword=Nhap tu khoa tim kiem: 
+search.sort_prompt=Chon kieu sap xep [1. Ten A-Z | 2. Ten Z-A | 3. Moi nhat]: 
+search.sorted_msg=Da sap xep danh ba theo: %s
+
+stats.title=DANH SACH YEU THICH & THONG KE NHOM
+stats.fav_section=--- LIEN HE YEU THICH (*) ---
+stats.group_section=--- THONG KE SO LUONG THEO NHOM ---
+stats.col_group=Nhom lien he
+stats.col_count=So luong
+stats.col_percent=Ty le
+stats.total_contacts=Tong so lien he: %d (Yeu thich: %d)
+
+csv.title=NHAP / XUAT DU LIEU CSV
+csv.opt1=1. Xuat toan bo danh ba ra tep .CSV (exports/)
+csv.opt2=2. Nhap danh ba tu tep .CSV
+csv.opt0=0. Quay lai Menu chinh
+csv.export_success=Xuat danh ba thanh cong ra tep: %s (Tong: %d lien he, chuan UTF-8 BOM).
+csv.export_empty=Danh ba trong, khong co du lieu de xuat!
+csv.import_prompt=Nhap duong dan tep .csv (Enter de dung mac dinh '%s'): 
+csv.import_not_found=Khong tim thay tep CSV tai duong dan: %s
+csv.import_result=Hoan tat nhap CSV -> Thanh cong: %d | Bo qua trung SDT: %d | Loi dinh dang: %d
+csv.error=Loi xu ly tep CSV: %s
+
+settings.title=CAI DAT HE THONG (.CFG)
+settings.current=Cau hinh hien tai -> Ngon ngu: %s | Sap xep mac dinh: %s | So dong/trang: %d
+settings.opt1=1. Doi ngon ngu (VI / EN)
+settings.opt2=2. Doi tieu chi sap xep mac dinh (NAME_ASC / NAME_DESC / CREATED_DESC)
+settings.opt3=3. Doi so dong hien thi moi trang (page_size)
+settings.opt0=0. Quay lai Menu chinh
+settings.lang_prompt=Chon ngon ngu [1. Tieng Viet (VI) | 2. English (EN)]: 
+settings.sort_prompt=Chon sap xep mac dinh [1. Ten A-Z | 2. Ten Z-A | 3. Moi nhat]: 
+settings.page_prompt=Nhap so dong hien thi moi trang (5 - 50): 
+settings.saved=Da luu cau hinh moi vao config/settings.cfg!
+
+list.title=DANH SACH TOAN BO LIEN HE
+list.page_info=Trang %d / %d (Tong %d lien he) | [N] Trang sau | [P] Trang truoc | [A] Xem tat ca | [0] Quay lai: 

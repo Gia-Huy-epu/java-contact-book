@@ -1,0 +1,22 @@
+# Tep bien dich Java
+*.class
+out/
+bin/
+build/
+
+# Tep cau hinh IDE rieng
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Tep he dieu hanh
+.DS_Store
+Thumbs.db
+
+# Khong day du lieu nguoi dung va file CSV xuat thu nghiem len GitHub
+savedata/*
+!savedata/.gitkeep
+exports/*
+!exports/.gitkeep
